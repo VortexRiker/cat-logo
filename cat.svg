@@ -1,4 +1,4 @@
-<svg class="cat" viewBox="0 0 100 100">
+<svg class="cat" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
     <polygon points=
     "
         25,95                       
@@ -25,8 +25,8 @@
         5,5
     "
     fill="none" stroke="#e0b887" stroke-width="4"/>
-    <rect class="eye right"x="22" y="42" stroke="#000" stroke-width="1" width="20" height="10" rx="3" />
-    <rect class="eye left"x="58" y="42" stroke="#000" stroke-width="1" width="20" height="10" rx="3" />
+    <rect class="eye right" x="22" y="42" stroke="#000" stroke-width="1" width="20" height="10" rx="3" />
+    <rect class="eye left" x="58" y="42" stroke="#000" stroke-width="1" width="20" height="10" rx="3" />
     <rect class="iris right" x="30" y="43" width="4" height="8" rx="2" fill="#e47c56"/>
     <rect class="iris left" x="66" y="43" width="4" height="8" rx="2" fill="#e47c56"/>
     <polygon points=
