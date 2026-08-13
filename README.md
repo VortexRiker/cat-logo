@@ -1,5 +1,8 @@
 # cat-logo
 SVG logo that depicts an orange cat. Includes optional animation script.
+## Preview
+
+![Preview](./cat.svg)
 
 ## License
 

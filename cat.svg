@@ -25,10 +25,10 @@
         5,5
     "
     fill="none" stroke="#e0b887" stroke-width="4"/>
-    <rect class="eye right" x="22" y="42" stroke="#000" stroke-width="1" width="20" height="10" rx="3" />
-    <rect class="eye left" x="58" y="42" stroke="#000" stroke-width="1" width="20" height="10" rx="3" />
-    <rect class="iris right" x="30" y="43" width="4" height="8" rx="2" fill="#e47c56"/>
-    <rect class="iris left" x="66" y="43" width="4" height="8" rx="2" fill="#e47c56"/>
+    <rect class="eye right" x="22" y="42" fill="#f5f5dc" stroke="#000" stroke-width="1" width="20" height="10" rx="3" />
+    <rect class="eye left" x="58" y="42" fill="#f5f5dc" stroke="#000" stroke-width="1" width="20" height="10" rx="3" />
+    <rect class="iris right" x="30" y="43" fill="#e47c56" stroke="#000" stroke-width="1" width="4" height="8" rx="2" />
+    <rect class="iris left" x="66" y="43" fill="#e47c56" stroke="#000" stroke-width="1" width="4" height="8" rx="2" />            
     <polygon points=
     "
         50,65
