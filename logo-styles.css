@@ -1,0 +1,21 @@
+:root
+{
+    --color-logo-face: #e0b887;
+    --color-logo-eye: #f5f5dc;
+    --color-logo-iris: #e47c56;
+}
+
+.logo-face
+{
+    color: var(--color-logo-face);
+}
+
+.logo-eye
+{
+    color: var(--color-logo-eye);
+}
+
+.logo-iris
+{
+    color: var(--color-logo-iris);
+}
